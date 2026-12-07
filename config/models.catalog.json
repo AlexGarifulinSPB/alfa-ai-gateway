@@ -1,0 +1,1652 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-13T13:15:13.843496+03:00",
+  "meaning": "One entry per model access route, not a claim of successful generation",
+  "summary": {
+    "total_access_entries": 79,
+    "by_status": {
+      "authentication_required": 1,
+      "cli_ready": 7,
+      "configured_unverified": 12,
+      "live_account_catalog": 20,
+      "live_http_available": 9,
+      "live_public_catalog": 27,
+      "unavailable": 3
+    },
+    "by_provider": {
+      "anthropic": 14,
+      "antigravity": 6,
+      "codex_cli": 7,
+      "egor": 1,
+      "google_api": 5,
+      "kimi_acp": 1,
+      "moonshot": 6,
+      "openrouter": 27,
+      "platon": 1,
+      "infra-host": 1,
+      "station": 8,
+      "thinkbook": 1,
+      "zvezda": 1
+    },
+    "gateway_compatible": 45,
+    "gateway_enabled": 1
+  },
+  "routing_profiles": {
+    "alfa-interactive": [
+      "zvezda"
+    ],
+    "alfa-accurate": [
+      "zvezda"
+    ],
+    "alfa-node-station": [
+      "station"
+    ],
+    "local-llm-node": [
+      "zvezda"
+    ],
+    "alfa-node-platon": [
+      "platon"
+    ],
+    "alfa-node-thinkbook": [
+      "thinkbook"
+    ],
+    "alfa-node-egor": [
+      "egor"
+    ]
+  },
+  "sources": [
+    "config/discovery/local-models.json",
+    "config/discovery/kimi-models.json",
+    "config/discovery/claude-models.json",
+    "config/discovery/openrouter-models.json",
+    "Canonical 17-position model matrix dated 2026-11-10",
+    "_сервис/control-center/model_transport.py and core.py",
+    "app-node CLI version and login checks dated 2026-11-12"
+  ],
+  "entries": [
+    {
+      "entry_id": "zvezda/google/gemma-4-26b-a4b",
+      "registry_id": "zvezda-google-gemma-4-26b-a4b",
+      "provider": "zvezda",
+      "model": "google/gemma-4-26b-a4b",
+      "label": "google/gemma-4-26b-a4b",
+      "access": "openai_http",
+      "status": "live_http_available",
+      "evidence": "Unauthenticated GET /v1/models returned the model; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "http://127.0.0.1:1235/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": true,
+      "personal_data_allowed": false,
+      "matrix_slot": "local",
+      "aliases": []
+    },
+    {
+      "entry_id": "station/dolphin3-cyber-8b",
+      "registry_id": "station-dolphin3-cyber-8b",
+      "provider": "station",
+      "model": "dolphin3-cyber-8b",
+      "label": "dolphin3-cyber-8b",
+      "access": "openai_http",
+      "status": "live_http_available",
+      "evidence": "Unauthenticated GET /v1/models returned the model; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "http://127.0.0.1:1234/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "local",
+      "aliases": []
+    },
+    {
+      "entry_id": "station/gemma-4-12b-it-qat",
+      "registry_id": "station-gemma-4-12b-it-qat",
+      "provider": "station",
+      "model": "gemma-4-12b-it-qat",
+      "label": "gemma-4-12b-it-qat",
+      "access": "openai_http",
+      "status": "live_http_available",
+      "evidence": "Unauthenticated GET /v1/models returned the model; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "http://127.0.0.1:1234/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "local",
+      "aliases": []
+    },
+    {
+      "entry_id": "station/gemma-4-26b-a4b-it-qat",
+      "registry_id": "station-gemma-4-26b-a4b-it-qat",
+      "provider": "station",
+      "model": "gemma-4-26b-a4b-it-qat",
+      "label": "gemma-4-26b-a4b-it-qat",
+      "access": "openai_http",
+      "status": "live_http_available",
+      "evidence": "Unauthenticated GET /v1/models returned the model; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "http://127.0.0.1:1234/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "local",
+      "aliases": []
+    },
+    {
+      "entry_id": "station/google/gemma-4-e4b",
+      "registry_id": "station-google-gemma-4-e4b",
+      "provider": "station",
+      "model": "google/gemma-4-e4b",
+      "label": "google/gemma-4-e4b",
+      "access": "openai_http",
+      "status": "live_http_available",
+      "evidence": "Unauthenticated GET /v1/models returned the model; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "http://127.0.0.1:1234/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "local",
+      "aliases": []
+    },
+    {
+      "entry_id": "station/huihui-gemma-4-26b-a4b-it-qat-unquantized-abliterated",
+      "registry_id": "station-huihui-gemma-4-26b-a4b-it-qat-unquantized-abliterated",
+      "provider": "station",
+      "model": "huihui-gemma-4-26b-a4b-it-qat-unquantized-abliterated",
+      "label": "huihui-gemma-4-26b-a4b-it-qat-unquantized-abliterated",
+      "access": "openai_http",
+      "status": "live_http_available",
+      "evidence": "Unauthenticated GET /v1/models returned the model; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "http://127.0.0.1:1234/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "local",
+      "aliases": []
+    },
+    {
+      "entry_id": "station/qwen3-30b-a3b-instruct-2507",
+      "registry_id": "station-qwen3-30b-a3b-instruct-2507",
+      "provider": "station",
+      "model": "qwen3-30b-a3b-instruct-2507",
+      "label": "qwen3-30b-a3b-instruct-2507",
+      "access": "openai_http",
+      "status": "live_http_available",
+      "evidence": "Unauthenticated GET /v1/models returned the model; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "http://127.0.0.1:1234/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "local",
+      "aliases": []
+    },
+    {
+      "entry_id": "station/text-embedding-nomic-embed-text-v1.5",
+      "registry_id": "station-text-embedding-nomic-embed-text-v1.5",
+      "provider": "station",
+      "model": "text-embedding-nomic-embed-text-v1.5",
+      "label": "text-embedding-nomic-embed-text-v1.5",
+      "access": "openai_http",
+      "status": "live_http_available",
+      "evidence": "Unauthenticated GET /v1/models returned the model; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "http://127.0.0.1:1234/v1",
+      "capabilities": [
+        "embeddings"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "local",
+      "aliases": []
+    },
+    {
+      "entry_id": "station/thedrummer_orion-26b-a4b-v1.1",
+      "registry_id": "station-thedrummer_orion-26b-a4b-v1.1",
+      "provider": "station",
+      "model": "thedrummer_orion-26b-a4b-v1.1",
+      "label": "thedrummer_orion-26b-a4b-v1.1",
+      "access": "openai_http",
+      "status": "live_http_available",
+      "evidence": "Unauthenticated GET /v1/models returned the model; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "http://127.0.0.1:1234/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "local",
+      "aliases": []
+    },
+    {
+      "entry_id": "platon/gemma-4-12b-it-qat",
+      "registry_id": "platon-gemma-4-12b-it-qat",
+      "provider": "platon",
+      "model": "gemma-4-12b-it-qat",
+      "label": "Platon",
+      "access": "openai_http",
+      "status": "unavailable",
+      "evidence": "Live probe returned URLError",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "local",
+      "aliases": []
+    },
+    {
+      "entry_id": "thinkbook/qwen-7b",
+      "registry_id": "thinkbook-qwen-7b",
+      "provider": "thinkbook",
+      "model": null,
+      "label": "Qwen 7B; exact upstream ID is not confirmed",
+      "access": "openai_http",
+      "status": "unavailable",
+      "evidence": "Live probe returned URLError",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "local",
+      "aliases": []
+    },
+    {
+      "entry_id": "egor/gemma-4-12b-it-qat",
+      "registry_id": "egor-gemma-4-12b-it-qat",
+      "provider": "egor",
+      "model": "gemma-4-12b-it-qat",
+      "label": "Egor",
+      "access": "openai_http",
+      "status": "unavailable",
+      "evidence": "Live probe returned URLError",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "local",
+      "aliases": []
+    },
+    {
+      "entry_id": "infra-host/gemma-4-26b-a4b",
+      "registry_id": "infra-host-gemma-4-26b-a4b",
+      "provider": "infra-host",
+      "model": "gemma-4-26b-a4b",
+      "label": "gemma-4-26b-a4b",
+      "access": "openai_http",
+      "status": "authentication_required",
+      "evidence": "GET /v1/models returned HTTP 401; the endpoint is reachable but its model list was not read",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "http://127.0.0.1:4000/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": true,
+      "matrix_slot": "local",
+      "aliases": [
+        "local-llm-node",
+        "ask.py --private",
+        "dolphin_local"
+      ]
+    },
+    {
+      "entry_id": "moonshot/kimi-k2.7-code-highspeed",
+      "registry_id": "moonshot-kimi-k2.7-code-highspeed",
+      "provider": "moonshot",
+      "model": "kimi-k2.7-code-highspeed",
+      "label": "kimi-k2.7-code-highspeed",
+      "access": "openai_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Moonshot GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.moonshot.ai/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "kimi",
+      "aliases": []
+    },
+    {
+      "entry_id": "moonshot/kimi-k3.1-pro",
+      "registry_id": "moonshot-kimi-k3.1-pro",
+      "provider": "moonshot",
+      "model": "kimi-k3.1-pro",
+      "label": "kimi-k3.1-pro",
+      "access": "openai_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Moonshot GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.moonshot.ai/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "kimi",
+      "aliases": []
+    },
+    {
+      "entry_id": "moonshot/kimi-k3.1-pro-highspeed",
+      "registry_id": "moonshot-kimi-k3.1-pro-highspeed",
+      "provider": "moonshot",
+      "model": "kimi-k3.1-pro-highspeed",
+      "label": "kimi-k3.1-pro-highspeed",
+      "access": "openai_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Moonshot GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.moonshot.ai/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "kimi",
+      "aliases": []
+    },
+    {
+      "entry_id": "moonshot/kimi-k2.6",
+      "registry_id": "moonshot-kimi-k2.6",
+      "provider": "moonshot",
+      "model": "kimi-k2.6",
+      "label": "kimi-k2.6",
+      "access": "openai_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Moonshot GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.moonshot.ai/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "kimi",
+      "aliases": []
+    },
+    {
+      "entry_id": "moonshot/kimi-k3",
+      "registry_id": "moonshot-kimi-k3",
+      "provider": "moonshot",
+      "model": "kimi-k3",
+      "label": "kimi-k3",
+      "access": "openai_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Moonshot GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.moonshot.ai/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "kimi",
+      "aliases": []
+    },
+    {
+      "entry_id": "moonshot/kimi-k2.7-code",
+      "registry_id": "moonshot-kimi-k2.7-code",
+      "provider": "moonshot",
+      "model": "kimi-k2.7-code",
+      "label": "kimi-k2.7-code",
+      "access": "openai_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Moonshot GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.moonshot.ai/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "kimi",
+      "aliases": []
+    },
+    {
+      "entry_id": "anthropic/claude-fable-5-2",
+      "registry_id": "anthropic-claude-fable-5-2",
+      "provider": "anthropic",
+      "model": "claude-fable-5-2",
+      "label": "claude-fable-5-2",
+      "access": "anthropic_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Anthropic GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.anthropic.com/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "anthropic/claude-haiku-5-5",
+      "registry_id": "anthropic-claude-haiku-5-5",
+      "provider": "anthropic",
+      "model": "claude-haiku-5-5",
+      "label": "claude-haiku-5-5",
+      "access": "anthropic_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Anthropic GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.anthropic.com/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "anthropic/claude-sonnet-5-5",
+      "registry_id": "anthropic-claude-sonnet-5-5",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "label": "claude-sonnet-5-5",
+      "access": "anthropic_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Anthropic GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.anthropic.com/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "anthropic/claude-opus-5-5",
+      "registry_id": "anthropic-claude-opus-5-5",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "label": "claude-opus-5-5",
+      "access": "anthropic_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Anthropic GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.anthropic.com/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "anthropic/claude-fable-5-1",
+      "registry_id": "anthropic-claude-fable-5-1",
+      "provider": "anthropic",
+      "model": "claude-fable-5-1",
+      "label": "claude-fable-5-1",
+      "access": "anthropic_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Anthropic GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.anthropic.com/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "anthropic/claude-opus-5",
+      "registry_id": "anthropic-claude-opus-5",
+      "provider": "anthropic",
+      "model": "claude-opus-5",
+      "label": "claude-opus-5",
+      "access": "anthropic_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Anthropic GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.anthropic.com/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "anthropic/claude-sonnet-5",
+      "registry_id": "anthropic-claude-sonnet-5",
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "label": "claude-sonnet-5",
+      "access": "anthropic_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Anthropic GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.anthropic.com/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "anthropic/claude-fable-5",
+      "registry_id": "anthropic-claude-fable-5",
+      "provider": "anthropic",
+      "model": "claude-fable-5",
+      "label": "claude-fable-5",
+      "access": "anthropic_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Anthropic GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.anthropic.com/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "anthropic/claude-opus-4-8",
+      "registry_id": "anthropic-claude-opus-4-8",
+      "provider": "anthropic",
+      "model": "claude-opus-4-8",
+      "label": "claude-opus-4-8",
+      "access": "anthropic_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Anthropic GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.anthropic.com/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "anthropic/claude-opus-4-7",
+      "registry_id": "anthropic-claude-opus-4-7",
+      "provider": "anthropic",
+      "model": "claude-opus-4-7",
+      "label": "claude-opus-4-7",
+      "access": "anthropic_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Anthropic GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.anthropic.com/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "anthropic/claude-sonnet-4-6",
+      "registry_id": "anthropic-claude-sonnet-4-6",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-6",
+      "label": "claude-sonnet-4-6",
+      "access": "anthropic_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Anthropic GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.anthropic.com/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "anthropic/claude-opus-4-6",
+      "registry_id": "anthropic-claude-opus-4-6",
+      "provider": "anthropic",
+      "model": "claude-opus-4-6",
+      "label": "claude-opus-4-6",
+      "access": "anthropic_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Anthropic GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.anthropic.com/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "anthropic/claude-opus-4-5-20251101",
+      "registry_id": "anthropic-claude-opus-4-5-20251101",
+      "provider": "anthropic",
+      "model": "claude-opus-4-5-20251101",
+      "label": "claude-opus-4-5-20251101",
+      "access": "anthropic_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Anthropic GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.anthropic.com/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "anthropic/claude-haiku-4-5-20251001",
+      "registry_id": "anthropic-claude-haiku-4-5-20251001",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "label": "claude-haiku-4-5-20251001",
+      "access": "anthropic_http",
+      "status": "live_account_catalog",
+      "evidence": "Authenticated Anthropic GET /v1/models; no generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://api.anthropic.com/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/anthropic/claude-fable-5.1",
+      "registry_id": "openrouter-anthropic-claude-fable-5.1",
+      "provider": "openrouter",
+      "model": "anthropic/claude-fable-5.1",
+      "label": "anthropic/claude-fable-5.1",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "claude_api",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/anthropic/claude-haiku-4.5",
+      "registry_id": "openrouter-anthropic-claude-haiku-4.5",
+      "provider": "openrouter",
+      "model": "anthropic/claude-haiku-4.5",
+      "label": "anthropic/claude-haiku-4.5",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "claude_api",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/anthropic/claude-opus-4.6",
+      "registry_id": "openrouter-anthropic-claude-opus-4.6",
+      "provider": "openrouter",
+      "model": "anthropic/claude-opus-4.6",
+      "label": "anthropic/claude-opus-4.6",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "claude_api",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/anthropic/claude-opus-5",
+      "registry_id": "openrouter-anthropic-claude-opus-5",
+      "provider": "openrouter",
+      "model": "anthropic/claude-opus-5",
+      "label": "anthropic/claude-opus-5",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "claude_api",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/anthropic/claude-opus-5.5",
+      "registry_id": "openrouter-anthropic-claude-opus-5.5",
+      "provider": "openrouter",
+      "model": "anthropic/claude-opus-5.5",
+      "label": "anthropic/claude-opus-5.5",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "claude_api",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/anthropic/claude-sonnet-4.5",
+      "registry_id": "openrouter-anthropic-claude-sonnet-4.5",
+      "provider": "openrouter",
+      "model": "anthropic/claude-sonnet-4.5",
+      "label": "anthropic/claude-sonnet-4.5",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "claude_api",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/anthropic/claude-sonnet-4.6",
+      "registry_id": "openrouter-anthropic-claude-sonnet-4.6",
+      "provider": "openrouter",
+      "model": "anthropic/claude-sonnet-4.6",
+      "label": "anthropic/claude-sonnet-4.6",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "claude_api",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/anthropic/claude-sonnet-5",
+      "registry_id": "openrouter-anthropic-claude-sonnet-5",
+      "provider": "openrouter",
+      "model": "anthropic/claude-sonnet-5",
+      "label": "anthropic/claude-sonnet-5",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "claude_api",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/deepseek/deepseek-chat",
+      "registry_id": "openrouter-deepseek-deepseek-chat",
+      "provider": "openrouter",
+      "model": "deepseek/deepseek-chat",
+      "label": "deepseek/deepseek-chat",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/google/gemini-2.5-pro",
+      "registry_id": "openrouter-google-gemini-2.5-pro",
+      "provider": "openrouter",
+      "model": "google/gemini-2.5-pro",
+      "label": "google/gemini-2.5-pro",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "antigravity",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/google/gemini-3.8-flash",
+      "registry_id": "openrouter-google-gemini-3.8-flash",
+      "provider": "openrouter",
+      "model": "google/gemini-3.8-flash",
+      "label": "google/gemini-3.8-flash",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "antigravity",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/google/gemma-4-26b-a4b-it:free",
+      "registry_id": "openrouter-google-gemma-4-26b-a4b-it-free",
+      "provider": "openrouter",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "label": "google/gemma-4-26b-a4b-it:free",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "antigravity",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/moonshotai/kimi-k2.5",
+      "registry_id": "openrouter-moonshotai-kimi-k2.5",
+      "provider": "openrouter",
+      "model": "moonshotai/kimi-k2.5",
+      "label": "moonshotai/kimi-k2.5",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "kimi",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/moonshotai/kimi-k2.6",
+      "registry_id": "openrouter-moonshotai-kimi-k2.6",
+      "provider": "openrouter",
+      "model": "moonshotai/kimi-k2.6",
+      "label": "moonshotai/kimi-k2.6",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "kimi",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/moonshotai/kimi-k2.7-code",
+      "registry_id": "openrouter-moonshotai-kimi-k2.7-code",
+      "provider": "openrouter",
+      "model": "moonshotai/kimi-k2.7-code",
+      "label": "moonshotai/kimi-k2.7-code",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "kimi",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/moonshotai/kimi-k3",
+      "registry_id": "openrouter-moonshotai-kimi-k3",
+      "provider": "openrouter",
+      "model": "moonshotai/kimi-k3",
+      "label": "moonshotai/kimi-k3",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "kimi",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/moonshotai/kimi-k3.1-pro",
+      "registry_id": "openrouter-moonshotai-kimi-k3.1-pro",
+      "provider": "openrouter",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "label": "moonshotai/kimi-k3.1-pro",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "kimi",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "registry_id": "openrouter-nvidia-nemotron-3-ultra-550b-a55b-free",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "label": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": null,
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/openai/gpt-4.1",
+      "registry_id": "openrouter-openai-gpt-4.1",
+      "provider": "openrouter",
+      "model": "openai/gpt-4.1",
+      "label": "openai/gpt-4.1",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/openai/gpt-5.5",
+      "registry_id": "openrouter-openai-gpt-5.5",
+      "provider": "openrouter",
+      "model": "openai/gpt-5.5",
+      "label": "openai/gpt-5.5",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/openai/gpt-5.6-luna",
+      "registry_id": "openrouter-openai-gpt-5.6-luna",
+      "provider": "openrouter",
+      "model": "openai/gpt-5.6-luna",
+      "label": "openai/gpt-5.6-luna",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/openai/gpt-5.6-sol",
+      "registry_id": "openrouter-openai-gpt-5.6-sol",
+      "provider": "openrouter",
+      "model": "openai/gpt-5.6-sol",
+      "label": "openai/gpt-5.6-sol",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/openai/gpt-5.6-terra",
+      "registry_id": "openrouter-openai-gpt-5.6-terra",
+      "provider": "openrouter",
+      "model": "openai/gpt-5.6-terra",
+      "label": "openai/gpt-5.6-terra",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/openai/gpt-6-astra",
+      "registry_id": "openrouter-openai-gpt-6-astra",
+      "provider": "openrouter",
+      "model": "openai/gpt-6-astra",
+      "label": "openai/gpt-6-astra",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/openai/gpt-6-luna",
+      "registry_id": "openrouter-openai-gpt-6-luna",
+      "provider": "openrouter",
+      "model": "openai/gpt-6-luna",
+      "label": "openai/gpt-6-luna",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/openai/gpt-6-sol",
+      "registry_id": "openrouter-openai-gpt-6-sol",
+      "provider": "openrouter",
+      "model": "openai/gpt-6-sol",
+      "label": "openai/gpt-6-sol",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "openrouter/openai/gpt-oss-120b",
+      "registry_id": "openrouter-openai-gpt-oss-120b",
+      "provider": "openrouter",
+      "model": "openai/gpt-oss-120b",
+      "label": "openai/gpt-oss-120b",
+      "access": "openai_http",
+      "status": "live_public_catalog",
+      "evidence": "Configured target exists in the public OpenRouter catalogue; account entitlement and generation were not tested",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://openrouter.ai/api/v1",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": true,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "codex-cli/gpt-5.6-terra",
+      "registry_id": "codex-cli-gpt-5.6-terra",
+      "provider": "codex_cli",
+      "model": "gpt-5.6-terra",
+      "label": "gpt-5.6-terra",
+      "access": "cli",
+      "status": "cli_ready",
+      "evidence": "app-node codex-cli 0.162.1 and 'Logged in using ChatGPT'; individual generation was not run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": null,
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "codex-cli/gpt-6-sol",
+      "registry_id": "codex-cli-gpt-6-sol",
+      "provider": "codex_cli",
+      "model": "gpt-6-sol",
+      "label": "gpt-6-sol",
+      "access": "cli",
+      "status": "cli_ready",
+      "evidence": "app-node codex-cli 0.162.1 and 'Logged in using ChatGPT'; individual generation was not run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": null,
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "codex-cli/gpt-6-luna",
+      "registry_id": "codex-cli-gpt-6-luna",
+      "provider": "codex_cli",
+      "model": "gpt-6-luna",
+      "label": "gpt-6-luna",
+      "access": "cli",
+      "status": "cli_ready",
+      "evidence": "app-node codex-cli 0.162.1 and 'Logged in using ChatGPT'; individual generation was not run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": null,
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "codex-cli/gpt-6-astra",
+      "registry_id": "codex-cli-gpt-6-astra",
+      "provider": "codex_cli",
+      "model": "gpt-6-astra",
+      "label": "gpt-6-astra",
+      "access": "cli",
+      "status": "cli_ready",
+      "evidence": "app-node codex-cli 0.162.1 and 'Logged in using ChatGPT'; individual generation was not run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": null,
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "codex-cli/gpt-5.6-sol",
+      "registry_id": "codex-cli-gpt-5.6-sol",
+      "provider": "codex_cli",
+      "model": "gpt-5.6-sol",
+      "label": "gpt-5.6-sol",
+      "access": "cli",
+      "status": "cli_ready",
+      "evidence": "app-node codex-cli 0.162.1 and 'Logged in using ChatGPT'; individual generation was not run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": null,
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "codex-cli/gpt-5.6-luna",
+      "registry_id": "codex-cli-gpt-5.6-luna",
+      "provider": "codex_cli",
+      "model": "gpt-5.6-luna",
+      "label": "gpt-5.6-luna",
+      "access": "cli",
+      "status": "cli_ready",
+      "evidence": "app-node codex-cli 0.162.1 and 'Logged in using ChatGPT'; individual generation was not run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": null,
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "codex-cli/gpt-5.5",
+      "registry_id": "codex-cli-gpt-5.5",
+      "provider": "codex_cli",
+      "model": "gpt-5.5",
+      "label": "gpt-5.5",
+      "access": "cli",
+      "status": "cli_ready",
+      "evidence": "app-node codex-cli 0.162.1 and 'Logged in using ChatGPT'; individual generation was not run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": null,
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "codex",
+      "aliases": []
+    },
+    {
+      "entry_id": "antigravity/gemini-4-carbon",
+      "registry_id": "antigravity-gemini-4-carbon",
+      "provider": "antigravity",
+      "model": null,
+      "label": "Gemini 4 Carbon",
+      "access": "gui_cli",
+      "status": "configured_unverified",
+      "evidence": "Canonical 17-position matrix dated 2026-11-10; no fresh generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": null,
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "antigravity",
+      "aliases": []
+    },
+    {
+      "entry_id": "antigravity/gemini-3.1-pro-high",
+      "registry_id": "antigravity-gemini-3.1-pro-high",
+      "provider": "antigravity",
+      "model": "gemini-3.1-pro-high",
+      "label": "Gemini 4 Argon",
+      "access": "gui_cli",
+      "status": "configured_unverified",
+      "evidence": "Canonical 17-position matrix dated 2026-11-10; no fresh generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": null,
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "antigravity",
+      "aliases": []
+    },
+    {
+      "entry_id": "antigravity/gemini-3.8-flash-medium",
+      "registry_id": "antigravity-gemini-3.8-flash-medium",
+      "provider": "antigravity",
+      "model": "gemini-3.8-flash-medium",
+      "label": "Gemini 3.8 Flash",
+      "access": "gui_cli",
+      "status": "configured_unverified",
+      "evidence": "Canonical 17-position matrix dated 2026-11-10; no fresh generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": null,
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "antigravity",
+      "aliases": []
+    },
+    {
+      "entry_id": "antigravity/claude-opus-4-6-thinking",
+      "registry_id": "antigravity-claude-opus-4-6-thinking",
+      "provider": "antigravity",
+      "model": "claude-opus-4-6-thinking",
+      "label": "Claude Opus 5.5",
+      "access": "gui_cli",
+      "status": "configured_unverified",
+      "evidence": "Canonical 17-position matrix dated 2026-11-10; no fresh generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": null,
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "antigravity",
+      "aliases": []
+    },
+    {
+      "entry_id": "antigravity/claude-sonnet-4-6",
+      "registry_id": "antigravity-claude-sonnet-4-6",
+      "provider": "antigravity",
+      "model": "claude-sonnet-4-6",
+      "label": "Claude Sonnet 5.5",
+      "access": "gui_cli",
+      "status": "configured_unverified",
+      "evidence": "Canonical 17-position matrix dated 2026-11-10; no fresh generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": null,
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "antigravity",
+      "aliases": []
+    },
+    {
+      "entry_id": "antigravity/gpt-oss-120b-medium",
+      "registry_id": "antigravity-gpt-oss-120b-medium",
+      "provider": "antigravity",
+      "model": "gpt-oss-120b-medium",
+      "label": "GPT-OSS 120B",
+      "access": "gui_cli",
+      "status": "configured_unverified",
+      "evidence": "Canonical 17-position matrix dated 2026-11-10; no fresh generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": null,
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "antigravity",
+      "aliases": []
+    },
+    {
+      "entry_id": "kimi-acp/kimi-code-kimi-for-coding",
+      "registry_id": "kimi-acp-kimi-code-kimi-for-coding",
+      "provider": "kimi_acp",
+      "model": "kimi-code/kimi-for-coding",
+      "label": "kimi-code/kimi-for-coding",
+      "access": "acp",
+      "status": "configured_unverified",
+      "evidence": "app-node T3 Code to ACP route is declared in the canonical matrix; no fresh health call was made",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": null,
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "kimi",
+      "aliases": []
+    },
+    {
+      "entry_id": "google-api/gemini-3-flash-preview",
+      "registry_id": "google-api-gemini-3-flash-preview",
+      "provider": "google_api",
+      "model": "gemini-3-flash-preview",
+      "label": "gemini-3-flash-preview",
+      "access": "google_generate_content",
+      "status": "configured_unverified",
+      "evidence": "Configured in model_transport.py; no authenticated model-list call or generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "antigravity",
+      "aliases": []
+    },
+    {
+      "entry_id": "google-api/gemini-3.1-flash-lite-preview",
+      "registry_id": "google-api-gemini-3.1-flash-lite-preview",
+      "provider": "google_api",
+      "model": "gemini-3.1-flash-lite-preview",
+      "label": "gemini-3.1-flash-lite-preview",
+      "access": "google_generate_content",
+      "status": "configured_unverified",
+      "evidence": "Configured in model_transport.py; no authenticated model-list call or generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "antigravity",
+      "aliases": []
+    },
+    {
+      "entry_id": "google-api/gemini-3.1-pro-preview",
+      "registry_id": "google-api-gemini-3.1-pro-preview",
+      "provider": "google_api",
+      "model": "gemini-3.1-pro-preview",
+      "label": "gemini-3.1-pro-preview",
+      "access": "google_generate_content",
+      "status": "configured_unverified",
+      "evidence": "Configured in model_transport.py; no authenticated model-list call or generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "antigravity",
+      "aliases": []
+    },
+    {
+      "entry_id": "google-api/gemma-4-26b-a4b-it",
+      "registry_id": "google-api-gemma-4-26b-a4b-it",
+      "provider": "google_api",
+      "model": "gemma-4-26b-a4b-it",
+      "label": "gemma-4-26b-a4b-it",
+      "access": "google_generate_content",
+      "status": "configured_unverified",
+      "evidence": "Configured in model_transport.py; no authenticated model-list call or generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "antigravity",
+      "aliases": []
+    },
+    {
+      "entry_id": "google-api/gemma-4-31b-it",
+      "registry_id": "google-api-gemma-4-31b-it",
+      "provider": "google_api",
+      "model": "gemma-4-31b-it",
+      "label": "gemma-4-31b-it",
+      "access": "google_generate_content",
+      "status": "configured_unverified",
+      "evidence": "Configured in model_transport.py; no authenticated model-list call or generation was run",
+      "checked_at": "2026-11-12T09:08:32+03:00",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "capabilities": [
+        "chat"
+      ],
+      "gateway_compatible": false,
+      "gateway_enabled": false,
+      "personal_data_allowed": false,
+      "matrix_slot": "antigravity",
+      "aliases": []
+    }
+  ]
+}

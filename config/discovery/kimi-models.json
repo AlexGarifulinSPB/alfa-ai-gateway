@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "default_top_model": "kimi-k2.6",
+  "highspeed_top_model": "kimi-k3",
+  "code_top_model": "kimi-k2.7-code",
+  "available_models": [
+    "kimi-k2.7-code-highspeed",
+    "kimi-k3.1-pro",
+    "kimi-k3.1-pro-highspeed",
+    "kimi-k2.6",
+    "kimi-k3",
+    "kimi-k2.7-code"
+  ]
+}

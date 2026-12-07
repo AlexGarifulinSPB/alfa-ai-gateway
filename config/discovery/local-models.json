@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-11-12T09:01:12.796792+03:00",
+  "results": [
+    {
+      "node": "infra-host",
+      "url": "http://127.0.0.1:4000/v1/models",
+      "status": "authentication_required",
+      "http": 401,
+      "models": []
+    },
+    {
+      "node": "zvezda",
+      "url": "http://127.0.0.1:1235/v1/models",
+      "status": "available",
+      "http": 200,
+      "models": [
+        "google/gemma-4-26b-a4b"
+      ]
+    },
+    {
+      "node": "station",
+      "url": "http://127.0.0.1:1234/v1/models",
+      "status": "available",
+      "http": 200,
+      "models": [
+        "dolphin3-cyber-8b",
+        "gemma-4-12b-it-qat",
+        "gemma-4-26b-a4b-it-qat",
+        "google/gemma-4-e4b",
+        "huihui-gemma-4-26b-a4b-it-qat-unquantized-abliterated",
+        "qwen3-30b-a3b-instruct-2507",
+        "text-embedding-nomic-embed-text-v1.5",
+        "thedrummer_orion-26b-a4b-v1.1"
+      ]
+    },
+    {
+      "node": "platon",
+      "url": "http://127.0.0.1:11434/v1/models",
+      "status": "unavailable",
+      "error": "URLError",
+      "models": []
+    },
+    {
+      "node": "thinkbook",
+      "url": "http://127.0.0.1:11434/v1/models",
+      "status": "unavailable",
+      "error": "URLError",
+      "models": []
+    },
+    {
+      "node": "egor",
+      "url": "http://127.0.0.1:11434/v1/models",
+      "status": "unavailable",
+      "error": "URLError",
+      "models": []
+    }
+  ]
+}

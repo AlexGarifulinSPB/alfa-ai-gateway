@@ -1,0 +1,8 @@
+model = "claude-sonnet"
+model_provider = "alfa"
+
+[model_providers.alfa]
+name = "Alfa AI Gateway"
+base_url = "http://127.0.0.1:18081/v1"
+env_key = "ALFA_GATEWAY_KEY"
+wire_api = "responses"

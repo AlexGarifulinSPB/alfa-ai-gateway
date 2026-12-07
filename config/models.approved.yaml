@@ -1,0 +1,94 @@
+models:
+- id: auto-e26a5eab5bcf3e1e698b
+  enabled: true
+  provider: claude_cli
+  base_url: cli://claude-code
+  api_key_env: null
+  cli_command: claude
+  upstream_model: claude-fable-5-1
+  matrix_slot: claude_api
+  capabilities:
+  - chat
+  personal_data_allowed: false
+  priority: 40
+  timeout_seconds: 120.0
+  max_retries: 0
+  quality_score: 95
+  cost_score: 30
+  speed_score: 50
+  context_tokens: 200000
+  cost_model: subscription
+  input_cost_per_million: 0
+  output_cost_per_million: 0
+- id: auto-413e56bd6d0c8bcaac2f
+  enabled: true
+  provider: claude_cli
+  base_url: cli://claude-code
+  api_key_env: null
+  cli_command: claude
+  upstream_model: claude-haiku-5-5
+  matrix_slot: claude_api
+  capabilities:
+  - chat
+  personal_data_allowed: false
+  priority: 40
+  timeout_seconds: 120.0
+  max_retries: 0
+  quality_score: 65
+  cost_score: 80
+  speed_score: 90
+  context_tokens: 200000
+  cost_model: subscription
+  input_cost_per_million: 0
+  output_cost_per_million: 0
+- id: auto-1dab6888f45fa6fc1514
+  enabled: true
+  provider: claude_cli
+  base_url: cli://claude-code
+  api_key_env: null
+  cli_command: claude
+  upstream_model: claude-opus-5-5
+  matrix_slot: claude_api
+  capabilities:
+  - chat
+  personal_data_allowed: false
+  priority: 40
+  timeout_seconds: 120.0
+  max_retries: 0
+  quality_score: 100
+  cost_score: 20
+  speed_score: 40
+  context_tokens: 200000
+  cost_model: subscription
+  input_cost_per_million: 0
+  output_cost_per_million: 0
+- id: auto-73b35c32e6b57af6a1a5
+  enabled: true
+  provider: claude_cli
+  base_url: cli://claude-code
+  api_key_env: null
+  cli_command: claude
+  upstream_model: claude-sonnet-5-5
+  matrix_slot: claude_api
+  capabilities:
+  - chat
+  personal_data_allowed: false
+  priority: 40
+  timeout_seconds: 120.0
+  max_retries: 0
+  quality_score: 88
+  cost_score: 55
+  speed_score: 65
+  context_tokens: 200000
+  cost_model: subscription
+  input_cost_per_million: 0
+  output_cost_per_million: 0
+aliases:
+  claude-fable:
+  - auto-e26a5eab5bcf3e1e698b
+  claude-haiku:
+  - auto-413e56bd6d0c8bcaac2f
+  claude-opus:
+  - auto-1dab6888f45fa6fc1514
+  claude-sonnet:
+  - auto-73b35c32e6b57af6a1a5

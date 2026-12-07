@@ -1,0 +1,19 @@
+default_model = "claude-sonnet"
+telemetry = false
+
+[providers.alfa]
+type = "openai"
+base_url = "http://127.0.0.1:18081/v1"
+api_key_env = "ALFA_GATEWAY_KEY"
+
+[models."claude-sonnet"]
+provider = "alfa"
+model = "claude-sonnet"
+max_context_size = 200000
+capabilities = ["tool_use"]
+
+[models."local-code"]
+provider = "alfa"
+model = "local-code"
+max_context_size = 200000
+capabilities = ["tool_use"]

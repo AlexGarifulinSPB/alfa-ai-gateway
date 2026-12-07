@@ -1,0 +1,10 @@
+# Calibrated exact-file Write policy, keyed by stable upstream model ID.
+# Other chat operations retain the model's ordinary quality_score and routes.
+file_write:
+  diffuspace_clover-35b-a3b-preview: false
+  gemma-4-31b-it-ara-heretic: true
+  huihui-cyberstrike-offsec-35b-abliterated: false
+  huihui-gemma-4-12b-it-qat-unquantized-abliterated: true
+  huihui-gemma-4-26b-a4b-it-qat-unquantized-abliterated: true
+  huihui-qwen3-coder-30b-a3b-instruct-abliterated-i1: true
+  thedrummer_orion-26b-a4b-v1.1: true

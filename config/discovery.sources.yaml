@@ -1,0 +1,68 @@
+# Только явно разрешённые источники. Открытое сканирование сети не выполняется.
+sources:
+  - id: zvezda
+    provider: zvezda
+    base_url: http://127.0.0.1:1235/v1
+    enabled: true
+    matrix_slot: local
+  - id: station
+    provider: station
+    base_url: http://127.0.0.1:1234/v1
+    enabled: true
+    matrix_slot: local
+  - id: platon
+    provider: platon
+    base_url: http://127.0.0.1:11434/v1
+    enabled: true
+    matrix_slot: local
+  - id: thinkbook
+    provider: thinkbook
+    base_url: http://127.0.0.1:11434/v1
+    enabled: true
+    matrix_slot: local
+  - id: egor
+    provider: egor
+    base_url: http://127.0.0.1:11434/v1
+    enabled: true
+    matrix_slot: local
+  - id: infra-host
+    provider: infra-host
+    base_url: http://127.0.0.1:4000/v1
+    api_key_env: RU_GATE_API_KEY
+    enabled: true
+    matrix_slot: local
+  - id: moonshot
+    provider: moonshot
+    base_url: https://api.moonshot.ai/v1
+    api_key_env: MOONSHOT_API_KEY
+    enabled: true
+    matrix_slot: kimi
+  - id: claude-cli
+    provider: anthropic
+    protocol: claude_cli
+    base_url: cli://claude-code
+    cli_command: claude
+    enabled: true
+    matrix_slot: claude_api
+  - id: codex-cli
+    provider: openai
+    protocol: codex_cli
+    base_url: cli://codex-cli
+    cli_command: codex
+    enabled: true
+    matrix_slot: codex
+  # Необязательный вариант для отдельного API-ключа; для текущего CLI не нужен.
+  - id: anthropic-api
+    provider: anthropic
+    protocol: anthropic
+    base_url: https://api.anthropic.com/v1
+    api_key_env: ANTHROPIC_API_KEY
+    enabled: false
+    matrix_slot: claude_api
+  # Публичный каталог содержит слишком много моделей: массовое обнаружение выключено.
+  - id: openrouter
+    provider: openrouter
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    enabled: false
+    matrix_slot: null

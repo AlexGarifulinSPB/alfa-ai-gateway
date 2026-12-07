@@ -1,0 +1,31 @@
+# Managed aliases resolve only enabled models already present in models.approved.yaml.
+aliases:
+  local-1c:
+    - qwen3-30b-a3b-instruct-2507
+  local-code:
+    - huihui-qwen3-coder-30b-a3b-instruct-abliterated-i1
+    - huihui-cyberstrike-offsec-35b-abliterated
+  local-agent:
+    - diffuspace_clover-35b-a3b-preview
+    - huihui-qwen3-coder-30b-a3b-instruct-abliterated-i1
+    - huihui-cyberstrike-offsec-35b-abliterated
+  local-ru:
+    - thedrummer_orion-26b-a4b-v1.1
+    - diffuspace_clover-35b-a3b-preview
+  local-vision:
+    - huihui-gemma-4-26b-a4b-it-qat-unquantized-abliterated
+  local-vision-light:
+    - huihui-gemma-4-12b-it-qat-unquantized-abliterated
+  local-osint:
+    - huihui-cyberstrike-offsec-35b-abliterated
+    - diffuspace_clover-35b-a3b-preview
+  local-quality:
+    - gemma-4-31b-it-ara-heretic
+    - diffuspace_clover-35b-a3b-preview
+  local-write:
+    - gemma-4-31b-it-ara-heretic
+    - huihui-gemma-4-26b-a4b-it-qat-unquantized-abliterated
+    - huihui-gemma-4-12b-it-qat-unquantized-abliterated
+  local-embed:
+    - text-embedding-nomic-embed-text-v1.5
+    - text-embedding-embeddinggemma-2

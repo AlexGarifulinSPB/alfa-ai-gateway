@@ -1,0 +1,84 @@
+{
+  "candidates": [
+    {
+      "id": "e26a5eab5bcf3e1e698b",
+      "registry_id": "auto-e26a5eab5bcf3e1e698b",
+      "provider": "anthropic",
+      "protocol": "claude_cli",
+      "source_id": "claude-cli",
+      "model": "claude-fable-5-1",
+      "base_url": "cli://claude-code",
+      "api_key_env": null,
+      "cli_command": "claude",
+      "matrix_slot": "claude_api",
+      "capabilities": [
+        "chat"
+      ],
+      "discovery_status": "live_cli_catalog",
+      "status": "approved",
+      "first_seen_at": "2026-11-12T07:32:55.294808+00:00",
+      "decided_at": "2026-11-12T08:57:24.678040+00:00",
+      "decided_by": "owner"
+    },
+    {
+      "id": "413e56bd6d0c8bcaac2f",
+      "registry_id": "auto-413e56bd6d0c8bcaac2f",
+      "provider": "anthropic",
+      "protocol": "claude_cli",
+      "source_id": "claude-cli",
+      "model": "claude-haiku-5-5",
+      "base_url": "cli://claude-code",
+      "api_key_env": null,
+      "cli_command": "claude",
+      "matrix_slot": "claude_api",
+      "capabilities": [
+        "chat"
+      ],
+      "discovery_status": "live_cli_catalog",
+      "status": "approved",
+      "first_seen_at": "2026-11-12T07:32:55.296337+00:00",
+      "decided_at": "2026-11-12T08:57:31.522318+00:00",
+      "decided_by": "owner"
+    },
+    {
+      "id": "1dab6888f45fa6fc1514",
+      "registry_id": "auto-1dab6888f45fa6fc1514",
+      "provider": "anthropic",
+      "protocol": "claude_cli",
+      "source_id": "claude-cli",
+      "model": "claude-opus-5-5",
+      "base_url": "cli://claude-code",
+      "api_key_env": null,
+      "cli_command": "claude",
+      "matrix_slot": "claude_api",
+      "capabilities": [
+        "chat"
+      ],
+      "discovery_status": "live_cli_catalog",
+      "status": "approved",
+      "first_seen_at": "2026-11-12T07:32:55.299158+00:00",
+      "decided_at": "2026-11-12T08:57:35.988865+00:00",
+      "decided_by": "owner"
+    },
+    {
+      "id": "73b35c32e6b57af6a1a5",
+      "registry_id": "auto-73b35c32e6b57af6a1a5",
+      "provider": "anthropic",
+      "protocol": "claude_cli",
+      "source_id": "claude-cli",
+      "model": "claude-sonnet-5-5",
+      "base_url": "cli://claude-code",
+      "api_key_env": null,
+      "cli_command": "claude",
+      "matrix_slot": "claude_api",
+      "capabilities": [
+        "chat"
+      ],
+      "discovery_status": "live_cli_catalog",
+      "status": "approved",
+      "first_seen_at": "2026-11-12T07:32:55.302250+00:00",
+      "decided_at": "2026-11-12T08:57:42.138993+00:00",
+      "decided_by": "owner"
+    }
+  ]
+}

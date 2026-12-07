@@ -1,0 +1,93 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+export CLAUDE_CONFIG_DIR="${CLAUDE_ALFA_HOME:-$HOME/.claude-alfa-gateway}"
+install -d -m 700 "$CLAUDE_CONFIG_DIR"
+if [[ -z "${ALFA_GATEWAY_KEY:-}" ]]; then
+  ENV_FILE="${AI_GATEWAY_ENV_FILE:-$HOME/alfa-ai-gateway/shared/gateway.env}"
+  if [[ ! -r "$ENV_FILE" ]]; then
+    echo "Set ALFA_GATEWAY_KEY or provide a readable AI_GATEWAY_ENV_FILE" >&2
+    exit 1
+  fi
+  ALFA_GATEWAY_KEY="$(python3 - "$ENV_FILE" <<'PY'
+import json
+from pathlib import Path
+import sys
+
+for line in Path(sys.argv[1]).read_text().splitlines():
+    if line.startswith("AI_GATEWAY_API_KEYS="):
+        keys = json.loads(line.split("=", 1)[1])
+        if keys:
+            print(next(iter(keys)))
+            break
+else:
+    raise SystemExit("AI_GATEWAY_API_KEYS is empty or missing")
+PY
+)"
+  export ALFA_GATEWAY_KEY
+fi
+
+export ANTHROPIC_BASE_URL="${ALFA_GATEWAY_BASE_URL:-http://127.0.0.1:18081}"
+export ANTHROPIC_AUTH_TOKEN="$ALFA_GATEWAY_KEY"
+export ANTHROPIC_API_KEY="$ALFA_GATEWAY_KEY"
+export ANTHROPIC_MODEL="${ALFA_CLAUDE_MODEL:-claude-sonnet}"
+export CLAUDE_CODE_MAX_CONTEXT_TOKENS="${ALFA_CLAUDE_CONTEXT_TOKENS:-200000}"
+export CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
+
+if [[ "$ANTHROPIC_MODEL" == "local-write" ]]; then
+  for argument in "$@"; do
+    if [[ "$argument" == "--safe-mode" ]]; then
+      echo "local-write requires Write post-validation; --safe-mode disables hooks" >&2
+      exit 2
+    fi
+  done
+fi
+
+EXPECT_FILE="${ALFA_EXPECT_FILE:-}"
+EXPECT_SHA256="${ALFA_EXPECT_SHA256:-}"
+EXPECT_MANIFEST="${ALFA_EXPECT_MANIFEST:-}"
+if [[ -z "$EXPECT_FILE" && -z "$EXPECT_SHA256" && -z "$EXPECT_MANIFEST" ]]; then
+  exec "${CLAUDE_BIN:-/usr/bin/claude}" --settings "$CLAUDE_CONFIG_DIR/settings.json" "$@"
+fi
+if [[ -n "$EXPECT_MANIFEST" ]]; then
+  if [[ -n "$EXPECT_FILE" || -n "$EXPECT_SHA256" ]]; then
+    echo "ALFA_EXPECT_MANIFEST cannot be combined with ALFA_EXPECT_FILE or ALFA_EXPECT_SHA256" >&2
+    exit 2
+  fi
+  if [[ "$EXPECT_MANIFEST" != /* ]]; then
+    echo "ALFA_EXPECT_MANIFEST must be an absolute path" >&2
+    exit 2
+  fi
+else
+  if [[ -z "$EXPECT_FILE" || -z "$EXPECT_SHA256" ]]; then
+    echo "ALFA_EXPECT_FILE and ALFA_EXPECT_SHA256 must be set together" >&2
+    exit 2
+  fi
+  if [[ "$EXPECT_FILE" != /* || ! "$EXPECT_SHA256" =~ ^[0-9a-fA-F]{64}$ ]]; then
+    echo "ALFA_EXPECT_FILE must be absolute and ALFA_EXPECT_SHA256 must be 64 hex characters" >&2
+    exit 2
+  fi
+fi
+
+BACKUP_DIR="$(mktemp -d "${TMPDIR:-/tmp}/alfa-result-guard.XXXXXXXX")"
+trap 'rm -rf -- "$BACKUP_DIR"' EXIT
+if [[ -n "$EXPECT_MANIFEST" ]]; then
+  if ! python3 "$CLAUDE_CONFIG_DIR/verify_result.py" backup-manifest "$EXPECT_MANIFEST" "$BACKUP_DIR"; then
+    exit 2
+  fi
+else
+  if ! python3 "$CLAUDE_CONFIG_DIR/verify_result.py" backup "$EXPECT_FILE" "$BACKUP_DIR"; then
+    exit 2
+  fi
+fi
+
+status=0
+"${CLAUDE_BIN:-/usr/bin/claude}" --settings "$CLAUDE_CONFIG_DIR/settings.json" "$@" || status=$?
+if [[ "$status" -ne 0 ]]; then
+  exit "$status"
+fi
+if [[ -n "$EXPECT_MANIFEST" ]]; then
+  python3 "$CLAUDE_CONFIG_DIR/verify_result.py" verify-manifest "$EXPECT_MANIFEST" "$BACKUP_DIR"
+else
+  python3 "$CLAUDE_CONFIG_DIR/verify_result.py" "$EXPECT_FILE" "$EXPECT_SHA256" "$BACKUP_DIR"
+fi

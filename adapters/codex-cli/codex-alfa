@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+export CODEX_HOME="${CODEX_ALFA_HOME:-$HOME/.codex-alfa-gateway}"
+if [[ -z "${ALFA_GATEWAY_KEY:-}" ]]; then
+  ENV_FILE="${AI_GATEWAY_ENV_FILE:-$HOME/alfa-ai-gateway/shared/gateway.env}"
+  if [[ ! -r "$ENV_FILE" ]]; then
+    echo "Set ALFA_GATEWAY_KEY or provide a readable AI_GATEWAY_ENV_FILE" >&2
+    exit 1
+  fi
+  ALFA_GATEWAY_KEY="$(python3 - "$ENV_FILE" <<'PY'
+import json
+from pathlib import Path
+import sys
+
+for line in Path(sys.argv[1]).read_text().splitlines():
+    if line.startswith("AI_GATEWAY_API_KEYS="):
+        keys = json.loads(line.split("=", 1)[1])
+        if keys:
+            print(next(iter(keys)))
+            break
+else:
+    raise SystemExit("AI_GATEWAY_API_KEYS is empty or missing")
+PY
+)"
+  export ALFA_GATEWAY_KEY
+fi
+
+exec "${CODEX_BIN:-/usr/local/bin/codex}" "$@"

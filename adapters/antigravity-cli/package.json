@@ -1,0 +1,15 @@
+{
+  "name": "alfa-antigravity-cli-adapter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reproducible Antigravity CLI adapter for Alfa AI Gateway",
+  "scripts": {
+    "test": "node --test tests/overlay.test.js"
+  },
+  "dependencies": {
+    "free-antigravity-cli": "1.1.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

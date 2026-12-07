@@ -1,0 +1,24 @@
+# Git-managed display names keyed by upstream model, not dynamic auto-ID.
+names:
+  claude-fable-5-1: Claude Fable 5.1
+  claude-haiku-5-5: Claude Haiku 5.5
+  claude-opus-5-5: Claude Opus 5.5
+  claude-sonnet-5-5: Claude Sonnet 5.5
+  diffuspace_clover-35b-a3b-preview: Clover 35B A3B
+  gemma-4-31b-it-ara-heretic: Gemma 31B ARA Heretic
+  gpt-5.6-luna: GPT-5.6 Luna
+  gpt-5.6-sol: GPT-5.6 Sol
+  gpt-5.6-terra: GPT-5.6 Terra
+  gpt-6-astra: GPT-6 Astra
+  gpt-6-luna: GPT-6 Luna
+  gpt-6-sol: GPT-6 Sol
+  gpt-6.1-sol: GPT-6.1 Sol
+  gpt-6.1-terra: GPT-6.1 Terra
+  gpt-reserve: GPT Reserve
+  huihui-cyberstrike-offsec-35b-abliterated: CyberStrike 35B
+  huihui-gemma-4-12b-it-qat-unquantized-abliterated: Gemma 12B Vision
+  huihui-gemma-4-26b-a4b-it-qat-unquantized-abliterated: Gemma 26B Vision
+  huihui-qwen3-coder-30b-a3b-instruct-abliterated-i1: Qwen3 Coder 30B
+  text-embedding-embeddinggemma-2: EmbeddingGemma 2
+  text-embedding-nomic-embed-text-v1.5: Nomic Embed 1.5
+  thedrummer_orion-26b-a4b-v1.1: Orion 26B
